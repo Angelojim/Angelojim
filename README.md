@@ -56,7 +56,15 @@ My current work spans multiple proprietary software products across:
 
 ## Featured Projects
 
-Selected product showcases and technical case studies will be published independently as they become available.
+### Asfalistiko — Digital Insurance Ecosystem
+
+Interactive product demo showcasing a public discovery website and dedicated Consumer, Advisor, Agency and Super Admin portals.
+
+**Technology stack:** Next.js · React · TypeScript · Tailwind CSS
+
+[Project Showcase](https://github.com/Angelojim/asfalistiko-showcase) · [Live Demo](https://asfalistiko.net-merch.com/)
+
+*Application source code remains private.*
 
 ## Engineering Philosophy
 
