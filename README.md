@@ -1,6 +1,16 @@
-# AI & Software Product Builder
+<p align="center">
+  <img src="assets/github-readme.png" alt="Dimitris Angeloukos — Technology Founder & AI Product Architect" width="100%">
+</p>
 
-**Building intelligent software products, scalable platforms and automated systems.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/dimitrios-angeloukos">LinkedIn</a>
+</p>
+
+# Dimitris Angeloukos
+
+**Technology Founder & AI Product Architect**
+
+Building intelligent software products, scalable platforms and automated systems.
 
 ## About Me
 
@@ -8,14 +18,19 @@ I design and build AI-powered software products, SaaS platforms and intelligent 
 
 My work combines product strategy, software architecture and AI-assisted engineering, covering the entire product lifecycle — from concept and system design to implementation, deployment and continuous improvement.
 
-## Areas of Focus
+## Engineering Focus
 
-- Artificial Intelligence & Agentic Systems
-- SaaS Product Development
-- Software & Enterprise Architecture
-- Intelligent Workflow Automation
-- Data Intelligence & Analytics
-- Infrastructure & DevOps
+<table>
+<tr>
+<td align="center"><img src="assets/ai-systems.png" width="48" alt="AI Systems"><br><sub><b>AI Systems</b></sub></td>
+<td align="center"><img src="assets/saas-products.png" width="48" alt="SaaS Products"><br><sub><b>SaaS Products</b></sub></td>
+<td align="center"><img src="assets/architecture.png" width="48" alt="Architecture"><br><sub><b>Architecture</b></sub></td>
+<td align="center"><img src="assets/automation.png" width="48" alt="Automation"><br><sub><b>Automation</b></sub></td>
+<td align="center"><img src="assets/data-analytics.png" width="48" alt="Data & Analytics"><br><sub><b>Data & Analytics</b></sub></td>
+<td align="center"><img src="assets/security.png" width="48" alt="Security"><br><sub><b>Security</b></sub></td>
+<td align="center"><img src="assets/devops.png" width="48" alt="DevOps"><br><sub><b>DevOps</b></sub></td>
+</tr>
+</table>
 
 ## Technology Ecosystem
 
@@ -39,10 +54,14 @@ My current work spans multiple proprietary software products across:
 - Music & Data Intelligence
 - Digital Membership Ecosystems
 
+## Featured Projects
+
+Selected product showcases and technical case studies will be published independently as they become available.
+
 ## Engineering Philosophy
 
 Architecture-first development · Security by design · AI-assisted engineering · Product-driven innovation
 
 ---
 
-Most of my active projects are proprietary and maintained in private repositories. Selected project showcases and technical case studies will be published independently, without exposing proprietary source code or confidential information.
+Most of my active projects are proprietary and maintained in private repositories. Public showcases will not expose proprietary source code or confidential information.
